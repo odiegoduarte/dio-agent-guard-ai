@@ -1,6 +1,5 @@
-# 🛡️ GuardiAI — agente inteligente para cibersegurança
-
-> Um mentor de IA para aprender na [DIO](https://dio.me), agora com o olhar de quem trabalha com segurança.
+# 🛡️ GuardiAI
+> Um mentor e agente inteligente para cibersegurança.
 
 O **GuardiAI** é um agente inteligente para **cibersegurança e análise de vulnerabilidades**. Ele é um fork do [**DIO Agent**](https://github.com/digitalinnovationone/dio-agent): mantive o mentor que acompanha seus estudos e sua carreira, e dei a ele uma especialização em **AppSec** — a área que cuida para que a aplicação não abra brecha por onde ninguém devia entrar.
 
@@ -8,7 +7,6 @@ Na prática, continua sendo o mesmo companheiro de estudos. Só que, quando voc�
 
 Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
 
----
 
 ## ✨ Três palavras para começar
 
@@ -18,7 +16,6 @@ Você não precisa saber programar nem instalar nada complicado. Em **3 passos**
 
 Esses e outros termos estão no [Glossário](docs/glossary.md).
 
----
 
 ## 🛡️ A especialização GuardiAI
 
@@ -36,7 +33,6 @@ Esses e outros termos estão no [Glossário](docs/glossary.md).
 
 > ⚠️ Toda análise e todo teste usam apenas código e servidores **seus, de laboratório**. O GuardiAI nunca sugere mexer em sistema de terceiros.
 
----
 
 ## 🚀 Comece em 3 passos
 
@@ -67,7 +63,6 @@ Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pel
 
 Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [modelos de prompt](#-modelos-de-prompt) abaixo: quanto mais contexto você dá, melhor o agente ajuda.
 
----
 
 ## 🧩 As skills do agente
 
@@ -84,7 +79,6 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
----
 
 ## 📝 Modelos de prompt
 
@@ -145,8 +139,6 @@ O que devo testar para confirmar que o SQL Injection foi mitigado?
 Me pergunta o contexto antes de sugerir qualquer comando.
 ```
 
----
-
 ## 🔄 Mantenha o DIO Agent atualizado
 
 O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
@@ -177,13 +169,10 @@ dio-agent-guard-ai/
     └── youcom-mcp.md                Como conectar a busca do You.com
 ```
 
----
-
 ## 🤝 Contribua
 
 Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um pull request.
 
----
 
 ## 💬 Sobre este projeto
 
